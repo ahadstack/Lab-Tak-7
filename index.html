@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1a5276;
+        }
+
+        .form-container {
+            background-color: white;
+            width: 400px;
+            max-width: 90%;
+            margin: 20px auto;
+            padding: 25px;
+            border: 2px solid #3498db;
+            border-radius: 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 9px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .options {
+            margin-top: 8px;
+        }
+
+        .options label {
+            display: inline-block;
+            margin-right: 12px;
+            font-weight: normal;
+        }
+
+        textarea {
+            height: 80px;
+            resize: vertical;
+        }
+
+        .buttons {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        button {
+            background-color: #2874a6;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background-color: #154360;
+        }
+
+        .reset-btn {
+            background-color: #e74c3c;
+        }
+
+        .reset-btn:hover {
+            background-color: #922b21;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <div class="form-container">
+
+        <form>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="fullname"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"
+                   placeholder="Enter your password" required>
+
+            <label>Gender:</label>
+            <div class="options">
+                <label>
+                    <input type="radio" name="gender" value="Male">
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </label>
+            </div>
+
+            <label>Hobbies:</label>
+            <div class="options">
+                <label>
+                    <input type="checkbox" name="hobbies" value="Reading">
+                    Reading
+                </label>
+
+                <label>
+                    <input type="checkbox" name="hobbies" value="Sports">
+                    Sports
+                </label>
+
+                <label>
+                    <input type="checkbox" name="hobbies" value="Gaming">
+                    Gaming
+                </label>
+            </div>
+
+            <label for="department">Department:</label>
+            <select id="department" name="department" required>
+                <option value="">Select Department</option>
+                <option value="BSCS">BS Computer Science</option>
+                <option value="BBA">BBA</option>
+                <option value="IT">Information Technology</option>
+                <option value="SE">Software Engineering</option>
+            </select>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address"
+                      placeholder="Enter your address"></textarea>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <div class="buttons">
+                <button type="submit">Submit</button>
+                <button type="reset" class="reset-btn">Reset</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
